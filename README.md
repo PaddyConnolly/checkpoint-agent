@@ -18,7 +18,7 @@ ollama pull qwen2.5:7b
 
 # Install checkpoints
 uv sync
-cp config.yaml ~/.checkpoints/config.yaml
+cp config.yml ~/.checkpoints/config.yml
 
 # Build index
 uv run checkpoints index
